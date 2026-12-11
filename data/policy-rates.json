@@ -4,14 +4,14 @@
     "subtitle": "Monthly end-of-period rates, percent per year",
     "title": "Policy Rates: Selected Central Banks"
   },
-  "generated_at": "2026-12-04T10:01:30+00:00",
+  "generated_at": "2026-12-11T09:54:20+00:00",
   "series": [
     {
       "code": "AU",
       "label": "RBA",
       "latest": {
-        "month": "2026-10",
-        "value": 4.6
+        "month": "2026-11",
+        "value": 4.85
       },
       "reference_area": "Australia",
       "source_series": "M:AU",
@@ -203,6 +203,10 @@
         {
           "month": "2026-10",
           "value": 4.6
+        },
+        {
+          "month": "2026-11",
+          "value": 4.85
         }
       ]
     },
